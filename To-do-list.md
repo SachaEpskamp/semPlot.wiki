@@ -8,6 +8,7 @@
 
 - [ ] Means OpenMX RAM model
 - [ ] Select standardisation Mplus
+
 ## Not urgent
 
 - [ ] Show residuals as nodes
