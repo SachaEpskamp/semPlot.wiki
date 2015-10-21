@@ -6,7 +6,7 @@
 
 ## Urgent
 
-- [ ] Means OpenMX RAM model
+- [*] Means OpenMX RAM model
 - [ ] Select standardisation Mplus
 
 ## Not urgent
@@ -15,5 +15,5 @@
 - [ ] Document more examples
 - [ ] Hide certain nodes
 - [ ] Significance stars
-- [ ] Equality constraints in Thresholds
+- [*] Equality constraints in Thresholds
 - [ ] 
